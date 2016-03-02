@@ -1,0 +1,4 @@
+- Serialización del algoritmo, el motor y el estado
+- Atributos para detección de campos para generar GUI
+- Clase "Experimento" que conforme el entorno de ejecución del problema
+- Más criterios de terminación
